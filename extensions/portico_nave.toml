@@ -1,14 +1,14 @@
 id = "portico_nave"
-version = "1.8.1"
-author = "Donas Ingenieros"
+version = "1.9"
+author = "Donas-Engineers"
 author_url = "https://github.com/donasingenieros-stack"
 
 license = "GPL-3.0-or-later"
 
 repository = "https://github.com/donasingenieros-stack/ingetrazo-portico-nave"
 
-download = "https://raw.githubusercontent.com/donasingenieros-stack/ingetrazo-portico-nave/b26151a5e00ec6379b5c6b9b570154286583106c/portico_nave.py"
-sha256 = "73b8ad78a208b16ec1086ca9b4e99d18bcef10e19b48ddfae376340b206e245d"
+download = "https://raw.githubusercontent.com/donasingenieros-stack/ingetrazo-portico-nave/5b159e4dc87d8bdeb46a68859a0bd4f5f1830dc4/portico_nave.py"
+sha256 = "41a7cc2fdae74107fcf1f89d3c0b86ea21b431914496bfc4ce581ed2d1174bda"
 
 ingetrazo = "0.6.2.1"
 
